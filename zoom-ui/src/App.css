@@ -1,0 +1,242 @@
+/* Reset some basic styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Full page layout */
+.app-container {
+  height: 100vh;
+  width: 100%;
+  background-color: #3D52A0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+/* Settings icon */
+.settings-icon {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.icon {
+  height: 24px;
+  width: 24px;
+  stroke: white;
+  cursor: pointer;
+}
+
+/* Centered Zoom text */
+.logo-section {
+  color: white;
+  margin-top: 100px;
+}
+
+.zoom-text {
+  font-size: 100px;       /* much bigger font size */
+        /* bold and strong */   /* slightly tighter letters */
+  color: white;
+}
+
+.workplace-text {
+  font-size: 60px;
+  margin-top: 5px;
+}
+
+/* Bottom section */
+.bottom-section {
+  background-color: white;
+  width: 100%;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  padding: 40px 20px 60px;
+}
+
+.welcome-text {
+  font-size: 100px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.subtext {
+  color: gray;
+  margin-bottom: 25px;
+}
+
+/* Buttons */
+.btn {
+  width: 90%;
+  max-width: 350px;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 8px 0;
+  cursor: pointer;
+  border: none;
+}
+
+.primary {
+  background-color: #3D52A0;
+  color: white;
+}
+
+.secondary {
+  background-color: #f1f4ff;
+  color: #3D52A0;
+}
+/* Sign-in page */
+.signin-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #c4d4fd;
+}
+
+.signin-title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #3D52A0;
+}
+
+.signin-form {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  max-width: 350px;
+}
+
+.signin-form input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid black;
+  border-radius: 8px;
+  font-size: 16px;
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Home Screen Layout */
+.app-container {
+  height: 100vh;
+  width: 100%;
+  background-color: #3D52A0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.settings-icon {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.icon {
+  height: 24px;
+  width: 24px;
+  stroke: white;
+  cursor: pointer;
+}
+
+/* Logo Section */
+.logo-section {
+  color: white;
+  margin-top: 100px;
+}
+
+
+/* Bottom Section */
+.bottom-section {
+  background-color: white;
+  width: 100%;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  padding: 40px 20px 60px;
+}
+
+.welcome-text {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.subtext {
+  color: gray;
+  margin-bottom: 25px;
+}
+
+/* Buttons */
+.btn {
+  width: 90%;
+  max-width: 350px;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 8px 0;
+  cursor: pointer;
+  border: none;
+}
+
+.primary {
+  background-color: #3D52A0;
+  color: white;
+  width: 400px;
+}
+
+.secondary {
+  background-color: #f1f4ff;
+  color: #0066ff;
+}
+
+
+
+.signin-form {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  max-width: 350px;
+}
+
+.signin-form input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+/* Dashboard Page */
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #c4d4fd;
+}
+
+.dashboard-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
